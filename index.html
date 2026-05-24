@@ -184,6 +184,16 @@ params.get("price")
 "49"
 );
 
+document
+.getElementById("description")
+.innerText =
+"$" +
+(
+params.get("description")
+||
+"no details available"
+);
+
 function startLearning(){
 
 if(
